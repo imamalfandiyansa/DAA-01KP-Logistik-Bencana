@@ -1,0 +1,21 @@
+Final Project
+Membuat Artikel Ilmiah secara berkelompok (3-4 orang)
+
+mahasiswa mencari permasalahan real yang akan di angkat, kemudian mencari algoritma yang tepat untuk menyelesaikan permasalahan tersebut untuk kemudian dituangkan ke artikel ilmiah
+
+Submission terdiri dari:
+
+1. Source Code (Boleh Berupa Link Repository yang ditambahkan ke slide_presentasi)
+
+2. Artikel (silakan sesuaikan dengan template jurnal yang dituju, cari saja yang gratis)
+
+contoh: 
+https://jurnal.surakarta.go.id/index.php/jbs/AuthorFees (Sinta 4; Free Cost)
+https://jurnal.uns.ac.id/itsmart (Fatisda, Free Cost)
+list jurnal lain ada di https://informatika.amikom.ac.id/jurnal-informatika/ (tetapi perlu di cek jg via https://sinta.kemdikbud.go.id/ apakah jurnal tersebut masih terakreditasi atau tidak).
+
+dianjurkan artikel untuk disubmit juga ke portal jurnal yang dituju (tidak wajib). Link jurnal yang dituju ditambahkan ke slide_presentasi / file txt. 
+
+3. Slide_Presentasi
+
+Submission boleh berupa .zip atau link ke web/blog/repository yang memuat ketiga item tersebut. Submission dikirim ke email dosen pengampu maksimal H-1 pertemuan 15

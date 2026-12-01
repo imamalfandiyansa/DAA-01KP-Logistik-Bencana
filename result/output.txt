@@ -1,0 +1,124 @@
+==============================================================================
+SPESIFIKASI LINGKUNGAN EKSPERIMEN
+==============================================================================
+OS / Platform : Linux 7.0.0-44-generic (x86_64)
+Processor     : Tidak terdeteksi otomatis
+CPU Logical   : 8 core
+Python        : 3.14.4
+Random Seed   : 42
+DP Max Cells  : 10,000,000
+B&B Timeout   : 5.0 detik
+==============================================================================
+
+[1/4] Menjalankan validasi silang (unit test & assert)...
+      -> Seluruh validasi silang LULUS 100%.
+
+[2/4] Menjalankan Jalur A (Simulasi Logistik Darurat Indonesia, n=23)...
+[3/4] Menjalankan Jalur B1 (Benchmark 3 Kelas Korelasi Martello & Toth)...
+[4/4] Menjalankan Jalur B2 (Uji Sensitivitas Penskalaan Kapasitas W)...
+
+==============================================================================
+RINGKASAN HASIL JALUR A (LOGISTIK DARURAT INDONESIA, n = 23)
+==============================================================================
+Skenario              Algoritma               Z  W_used   Gap(%)   Time(ms)    Mem(KB)   Nodes
+----------------------------------------------------------------------------------------------
+W1_Motor_50kg         Greedy_Standar        206      35   16.936      0.018       0.69       0
+W1_Motor_50kg         Greedy_Modifikasi     206      35   16.936      0.023       0.69       0
+W1_Motor_50kg         DP_2D                 248      50    0.000      0.129      10.65       0
+W1_Motor_50kg         Branch_and_Bound      248      50    0.000      0.055       1.64       8
+W2_Perahu_150kg       Greedy_Standar        550     135    2.482      0.020       0.72       0
+W2_Perahu_150kg       Greedy_Modifikasi     550     135    2.482      0.024       0.63       0
+W2_Perahu_150kg       DP_2D                 564     150    0.000      0.479      43.14       0
+W2_Perahu_150kg       Branch_and_Bound      564     150    0.000      0.060       1.92      36
+W3_Helikopter_500kg   Greedy_Standar       1140     450    0.350      0.010       0.78       0
+W3_Helikopter_500kg   Greedy_Modifikasi    1140     450    0.350      0.011       0.70       0
+W3_Helikopter_500kg   DP_2D                1144     475    0.000      1.629     237.70       0
+W3_Helikopter_500kg   Branch_and_Bound     1144     475    0.000      0.138       1.91      85
+W4_Caravan_1000kg     Greedy_Standar       1422     810    2.736      0.010       0.84       0
+W4_Caravan_1000kg     Greedy_Modifikasi    1422     810    2.736      0.011       0.76       0
+W4_Caravan_1000kg     DP_2D                1462     970    0.000      1.932     590.16       0
+W4_Caravan_1000kg     Branch_and_Bound     1462     955    0.000      0.108       2.13      49
+W5_TrukKapal_1500kg   Greedy_Standar       1606    1260    0.248      0.009       0.84       0
+W5_TrukKapal_1500kg   Greedy_Modifikasi    1606    1260    0.248      0.010       0.76       0
+W5_TrukKapal_1500kg   DP_2D                1610    1490    0.000      3.184     975.79       0
+W5_TrukKapal_1500kg   Branch_and_Bound     1610    1490    0.000      0.170       1.95      70
+
+==============================================================================
+RINGKASAN RATA-RATA JALUR B1 (3 KELAS KORELASI MARTELLO & TOTH)
+==============================================================================
+Kelas                   n Algoritma           AvgGap%  AvgTime(ms)  AvgMem(KB)   AvgNodes Status    
+----------------------------------------------------------------------------------------------------
+uncorrelated           20 Greedy_Standar        2.068        0.009         0.7        0.0 HEURISTIC 
+uncorrelated           20 Greedy_Modifikasi     2.068        0.010         0.7        0.0 HEURISTIC 
+uncorrelated           20 DP_2D                 0.000        7.271      2229.6        0.0 OPTIMAL   
+uncorrelated           20 Branch_and_Bound      0.000        0.071         2.1       33.3 OPTIMAL   
+uncorrelated           50 Greedy_Standar        0.019        0.026         1.1        0.0 HEURISTIC 
+uncorrelated           50 Greedy_Modifikasi     0.019        0.032         1.1        0.0 HEURISTIC 
+uncorrelated           50 DP_2D                 0.000       65.954     17298.0        0.0 OPTIMAL   
+uncorrelated           50 Branch_and_Bound      0.000        0.384         3.7      134.3 OPTIMAL   
+uncorrelated          100 Greedy_Standar        0.182        0.071         1.8        0.0 HEURISTIC 
+uncorrelated          100 Greedy_Modifikasi     0.182        0.082         1.8        0.0 HEURISTIC 
+uncorrelated          100 DP_2D                 0.000      386.958     69134.2        0.0 OPTIMAL   
+uncorrelated          100 Branch_and_Bound      0.000        1.479         5.8      212.7 OPTIMAL   
+uncorrelated          200 Greedy_Standar        0.028        0.154         9.0        0.0 HEURISTIC 
+uncorrelated          200 Greedy_Modifikasi     0.028        0.154         8.9        0.0 HEURISTIC 
+uncorrelated          200 DP_2D                   N/A        0.004         0.3        0.0 MEMORY_LIMIT
+uncorrelated          200 Branch_and_Bound      0.000        5.013        16.2      702.7 OPTIMAL   
+weakly_correlated      20 Greedy_Standar        1.055        0.018         0.7        0.0 HEURISTIC 
+weakly_correlated      20 Greedy_Modifikasi     1.055        0.022         0.7        0.0 HEURISTIC 
+weakly_correlated      20 DP_2D                 0.000       14.802      2190.2        0.0 OPTIMAL   
+weakly_correlated      20 Branch_and_Bound      0.000        0.742         5.5      240.3 OPTIMAL   
+weakly_correlated      50 Greedy_Standar        0.278        0.029         1.1        0.0 HEURISTIC 
+weakly_correlated      50 Greedy_Modifikasi     0.278        0.033         1.0        0.0 HEURISTIC 
+weakly_correlated      50 DP_2D                 0.000       90.817     15028.1        0.0 OPTIMAL   
+weakly_correlated      50 Branch_and_Bound      0.000        0.829         6.5      373.3 OPTIMAL   
+weakly_correlated     100 Greedy_Standar        0.121        0.063         1.8        0.0 HEURISTIC 
+weakly_correlated     100 Greedy_Modifikasi     0.121        0.067         1.8        0.0 HEURISTIC 
+weakly_correlated     100 DP_2D                 0.000      376.884     63420.3        0.0 OPTIMAL   
+weakly_correlated     100 Branch_and_Bound      0.000        1.413         8.5      454.7 OPTIMAL   
+weakly_correlated     200 Greedy_Standar        0.049        0.126         9.0        0.0 HEURISTIC 
+weakly_correlated     200 Greedy_Modifikasi     0.049        0.144         8.9        0.0 HEURISTIC 
+weakly_correlated     200 DP_2D                 0.000      486.012     79844.8        0.0 MEMORY_LIMIT/OPTIMAL
+weakly_correlated     200 Branch_and_Bound      0.000        2.606        15.1      308.0 OPTIMAL   
+strongly_correlated    20 Greedy_Standar        8.238        0.013         0.7        0.0 HEURISTIC 
+strongly_correlated    20 Greedy_Modifikasi     8.238        0.015         0.7        0.0 HEURISTIC 
+strongly_correlated    20 DP_2D                 0.000       12.629      2631.3        0.0 OPTIMAL   
+strongly_correlated    20 Branch_and_Bound      0.000        4.791        34.8     2694.7 OPTIMAL   
+strongly_correlated    50 Greedy_Standar        2.881        0.040         1.2        0.0 HEURISTIC 
+strongly_correlated    50 Greedy_Modifikasi     2.881        0.034         1.1        0.0 HEURISTIC 
+strongly_correlated    50 DP_2D                 0.000       89.955     17312.1        0.0 OPTIMAL   
+strongly_correlated    50 Branch_and_Bound      0.000      716.245      1586.6   240052.7 OPTIMAL   
+strongly_correlated   100 Greedy_Standar        0.924        0.087         1.9        0.0 HEURISTIC 
+strongly_correlated   100 Greedy_Modifikasi     0.924        0.097         1.8        0.0 HEURISTIC 
+strongly_correlated   100 DP_2D                 0.000      385.833     61886.8        0.0 OPTIMAL   
+strongly_correlated   100 Branch_and_Bound      0.203     3354.834      3306.8  1043781.7 OPTIMAL/TIMEOUT
+strongly_correlated   200 Greedy_Standar        0.379        0.223         8.9        0.0 HEURISTIC 
+strongly_correlated   200 Greedy_Modifikasi     0.379        0.311         8.9        0.0 HEURISTIC 
+strongly_correlated   200 DP_2D                 0.000      431.826     76174.9        0.0 MEMORY_LIMIT/OPTIMAL
+strongly_correlated   200 Branch_and_Bound      0.000     4664.377      6355.5  1614449.0 OPTIMAL/TIMEOUT
+
+==============================================================================
+RINGKASAN HASIL JALUR B2 (SENSITIVITAS SKALA W, n = 40, WEAKLY CORRELATED)
+==============================================================================
+ Skala          W Algoritma          Status          Time(ms)     Mem(KB)    Nodes
+----------------------------------------------------------------------------------
+    1x      9,670 Greedy_Modifikasi  HEURISTIC          0.037         0.9        0
+    1x      9,670 DP_2D              OPTIMAL           51.477      8689.4        0
+    1x      9,670 Branch_and_Bound   OPTIMAL            0.896        11.2      562
+   10x     96,700 Greedy_Modifikasi  HEURISTIC          0.031         0.9        0
+   10x     96,700 DP_2D              OPTIMAL          485.543     86905.6        0
+   10x     96,700 Branch_and_Bound   OPTIMAL            1.044        11.2      562
+  100x    967,000 Greedy_Modifikasi  HEURISTIC          0.037         0.9        0
+  100x    967,000 DP_2D              MEMORY_LIMIT       0.003         0.3        0
+  100x    967,000 Branch_and_Bound   OPTIMAL            1.263        11.2      562
+ 1000x  9,670,000 Greedy_Modifikasi  HEURISTIC          0.035         0.9        0
+ 1000x  9,670,000 DP_2D              MEMORY_LIMIT       0.003         0.3        0
+ 1000x  9,670,000 Branch_and_Bound   OPTIMAL            0.917        11.2      562
+
+[Info] matplotlib tidak terpasang; ekspor grafik dilewati (CSV tetap tersimpan).
+
+Selesai! File output yang dihasilkan:
+  1. hasil_jalur_a.csv
+  2. hasil_jalur_b.csv
+  3. hasil_jalur_b2_skala_w.csv
+
