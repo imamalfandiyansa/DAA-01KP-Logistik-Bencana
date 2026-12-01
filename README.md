@@ -10,7 +10,7 @@ Repositori ini merupakan dokumentasi **Final Project** mata kuliah **Desain dan 
 | :-: | :--- | :--- |
 | 1 | `Imam Alfandiyansa` | `L0125047` |
 | 2 | `Tangguh Reksa Hfiy` | `L0125132` |
-| 3 | `Muhammad Haarith An’amta` | `[NIM 3]` |
+| 3 | `Muhammad Haarith An’amta` | `L0125108` |
 | 4 | `[Nama Penulis 4]` | `[NIM 4]` |
 
 ---
