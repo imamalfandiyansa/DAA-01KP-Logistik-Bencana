@@ -20,7 +20,7 @@ Repositori ini merupakan dokumentasi **Final Project** mata kuliah **Desain dan 
 * **Nama Jurnal:** *ITSMART: Jurnal Ilmiah Teknologi dan Informasi* (Universitas Sebelas Maret)
 * **Tautan Portal:** https://jurnal.uns.ac.id/itsmart
 * **ISSN / E-ISSN:** 2301-7201 / 2541-5689
-* **Biaya Publikasi:** Gratis (*Free Cost*)
+* **Biaya Publikasi:** Gratis
 
 ---
 
