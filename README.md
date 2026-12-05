@@ -1,6 +1,11 @@
 # Optimasi Muatan Logistik Darurat Bencana di Indonesia Menggunakan 0/1 Knapsack Problem
 
-Repositori ini merupakan dokumentasi **Final Project** mata kuliah **Desain dan Analisis Algoritma (DAA)** yang membandingkan kinerja algoritma *Greedy* (Standar & Termodifikasi), *Dynamic Programming* (DP 2D), dan *Branch and Bound* (B&B dengan *Dantzig upper bound* $U_1$) pada *0/1 Knapsack Problem* (0/1 KP) untuk optimasi muatan logistik tanggap darurat bencana di Indonesia.
+<div align="center">
+  <a href="https://youtu.be/SKeNo8tIzi4" target="_blank">
+    <img src="https://img.youtube.com/vi/SKeNo8tIzi4/sddefault.jpg" alt="Video Presentasi - Optimasi Muatan Logistik Darurat Bencana Menggunakan 0/1 Knapsack Problem" width="640" />
+  </a>
+  <p><em>Klik gambar di atas untuk menonton video presentasi di YouTube (<a href="https://youtu.be/SKeNo8tIzi4">https://youtu.be/SKeNo8tIzi4</a>)</em></p>
+</div>
 
 ---
 
@@ -30,25 +35,26 @@ Struktur folder dan berkas di dalam repositori ini disusun agar seluruh komponen
 
 ```text
 DAA-01KP-Logistik-Bencana/
-├── README.md                              # Halaman utama repositori
-├── target_jurnal.txt                      # Tautan jurnal target (ITSMART UNS)
-├── artikel/                               # Kumpulan literatur referensi
-├── src/
-│   └── eksperimen_kp_logistik.py          # Skrip utama 4 algoritma + benchmark Jalur A & B
-├── result/
-│   ├── hasil_jalur_a.csv                  # Data aktual Jalur A (23 item logistik BNPB)
-│   ├── hasil_jalur_b.csv                  # Data aktual Jalur B1 (3 kelas korelasi)
-│   ├── hasil_jalur_b2_skala_w.csv         # Data aktual Jalur B2 (uji skala kapasitas W)
-│   ├── output.txt                         # Log terminal lengkap & hasil validasi silang
-│   └── grafik/
-│       ├── gambar_1_jalur_a.png           # Grafik nilai prioritas (Z) & utilisasi Jalur A
-│       ├── gambar_2_gap_korelasi.png      # Grafik optimality gap Greedy per kelas korelasi
-│       ├── gambar_3_runtime_korelasi.png  # Grafik runtime skala log (Jalur B1)
-│       └── gambar_4_skala_w.png           # Grafik sensitivitas waktu & memori terhadap W
+├── README.md                                          # Halaman utama repositori
+├── target_jurnal.txt                                  # Tautan jurnal target (ITSMART UNS)
+├── artikel/                                           # Kumpulan literatur referensi (11 berkas PDF)
 ├── paper/
-│   ├── Final.docx                         # Naskah artikel ilmiah (format Word ITSMART)
-│   └── Final.pdf                          # Versi PDF 
-└── slide/                                 # Folder untuk berkas slide presentasi
+│   ├── Final.docx                                     # Naskah artikel ilmiah (format Word ITSMART)
+│   └── Final.pdf                                      # Versi PDF naskah artikel ilmiah
+├── result/
+│   ├── hasil_jalur_a.csv                              # Data aktual Jalur A (23 item logistik BNPB)
+│   ├── hasil_jalur_b.csv                              # Data aktual Jalur B1 (3 kelas korelasi)
+│   ├── hasil_jalur_b2_skala_w.csv                     # Data aktual Jalur B2 (uji skala kapasitas W)
+│   ├── output.txt                                     # Log terminal lengkap & hasil validasi silang
+│   └── grafik/
+│       ├── gambar_1_jalur_a.png                       # Grafik nilai prioritas (Z) & utilisasi Jalur A
+│       ├── gambar_2_gap_korelasi.png                  # Grafik optimality gap Greedy per kelas korelasi
+│       ├── gambar_3_runtime_korelasi.png              # Grafik runtime skala log (Jalur B1)
+│       └── gambar_4_skala_w.png                       # Grafik sensitivitas waktu & memori terhadap W
+├── slide/
+│   └── Presentasi_Knapsack_Logistik_Darurat.pptx      # Berkas slide presentasi
+└── src/
+    └── eksperimen_kp_logistik.py                      # Skrip utama 4 algoritma + benchmark Jalur A & B
 ```
 
 ---
