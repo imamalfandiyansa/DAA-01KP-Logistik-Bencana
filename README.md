@@ -7,8 +7,6 @@
   <p><em>Klik gambar di atas untuk menonton video presentasi di YouTube (<a href="https://youtu.be/SKeNo8tIzi4">https://youtu.be/SKeNo8tIzi4</a>)</em></p>
 </div>
 
-Repositori ini merupakan dokumentasi **Final Project** mata kuliah **Desain dan Analisis Algoritma (DAA)** yang membandingkan kinerja algoritma *Greedy* (Standar & Termodifikasi), *Dynamic Programming* (DP 2D), dan *Branch and Bound* (B&B dengan *Dantzig upper bound* $U_1$) pada *0/1 Knapsack Problem* (0/1 KP) untuk optimasi muatan logistik tanggap darurat bencana di Indonesia.
-
 ---
 
 ## Anggota Kelompok
